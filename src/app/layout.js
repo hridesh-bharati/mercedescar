@@ -66,24 +66,24 @@ export const metadata = {
 export default function RootLayout({ children }) {
   const jsonLd = {
     '@context': 'https://schema.org',
-    '@type': 'AutoRepair',
+    '@type': ['AutoRepair', 'LocalBusiness'],
     '@id': `${SITE_URL}/#business`,
     name: 'Mercedes Garage Dubai',
     alternateName: 'German Auto Expert',
     image: `${SITE_URL}/images/logo.avif`,
     url: SITE_URL,
-    telephone: '+971567888808',
+    telephone: '+971 56 788 8808',
     email: 'info@mercedesgaragedubai.com',
     hasMap: 'https://maps.google.com/?cid=17256837091682858345',
     subjectOf: {
       '@type': 'CreativeWork',
-      name: 'Mercedes Garage Dubai & Service ',
+      name: 'Mercedes Garage Dubai Service Guide',
       url: `${SITE_URL}/llms.txt`,
       encodingFormat: 'text/markdown',
     },
     address: {
       '@type': 'PostalAddress',
-      streetAddress: 'Warehouse #S2, Al Quoz 20C Street Industrial Area 2',
+      streetAddress: 'Warehouse #S2, Al Quoz 20C Street, Industrial Area 2',
       addressLocality: 'Dubai',
       addressRegion: 'Dubai',
       addressCountry: 'AE',

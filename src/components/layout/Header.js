@@ -188,7 +188,7 @@ export default function Header() {
         <div className="container d-flex justify-content-between align-items-center py-2">
           <div className="d-flex align-items-center gap-2 text-white">
             <Icon path="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z M12 10a3 3 0 1 0 0-6 3 3 0 0 0 0 6z" size={14} />
-            <span>Warehouse #S2, Al Quoz 20C Street Industrial Area 2, Dubai, UAE</span>
+            <span>Warehouse #S2, Al Quoz 20C Street, Industrial Area 2, Dubai, UAE</span>
           </div>
           <div className="d-flex align-items-center gap-4">
             <a href="tel:+971567888808" className="text-decoration-none text-white d-flex align-items-center gap-1">

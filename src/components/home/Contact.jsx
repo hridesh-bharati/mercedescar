@@ -42,9 +42,9 @@ export default function Contact() {
   // ✅ NAP consistent with layout.jsx
   const contactItems = [
     {
-      label: 'Visit Our Mercedes Workshop',
+      label: 'Visit Our Al Quoz Workshop',
       value:
-        'Warehouse #S2, Al Quoz 20C Street, Industrial Area 2, Dubai',
+        'Warehouse #S2, Al Quoz 20C Street, Industrial Area 2, Dubai, UAE',
       icon: (
         <svg
           width="20"
@@ -143,15 +143,15 @@ export default function Contact() {
             </div>
             {/* ✅ Mercedes-focused H2 */}
             <h2 className="contact-heading mb-3">
-              Book Your Mercedes Service
+              Book Your Appointment
               <span className="contact-heading-accent">
                 {' '}
                 at Our Al Quoz Workshop.
               </span>
             </h2>
             <p className="contact-lead mb-0">
-              Connect with our factory-trained Mercedes specialists. Guaranteed
-              response within 30 minutes during standard operations.
+              Connect directly with our certified service advisors. Guaranteed
+              response within 30 minutes during workshop hours.
             </p>
           </div>
         </div>
@@ -270,12 +270,12 @@ export default function Contact() {
                 </div>
                 <div>
                   <h3 className="contact-form-title h5 mb-1">
-                    Instant Mercedes Service Request
+                    Quick Appointment Request
                   </h3>
                   <div className="contact-status-indicator d-flex align-items-center gap-2">
                     <span className="live-dot"></span>
                     <p className="contact-form-subtitle mb-0 small text-muted">
-                      Mercedes specialists online · Avg reply{' '}
+                      Service advisors online · Avg reply{' '}
                       <strong>18 mins</strong>
                     </p>
                   </div>

@@ -52,18 +52,18 @@ const faqs = [
 export default function AboutPage() {
   const organizationJsonLd = {
     '@context': 'https://schema.org',
-    '@type': 'AutoRepair',
+    '@type': ['AutoRepair', 'LocalBusiness'],
     '@id': `${SITE_URL}/#business`,
     name: SITE_NAME,
     alternateName: 'German Auto Expert',
     url: SITE_URL,
     logo: `${SITE_URL}/images/logo.avif`,
     image: `${SITE_URL}/images/logo.avif`,
-    telephone: '+971567888808',
+    telephone: '+971 56 788 8808',
     email: 'info@mercedesgaragedubai.com',
     address: {
       '@type': 'PostalAddress',
-      streetAddress: 'Warehouse #S2, Al Quoz 20C Street Industrial Area 2',
+      streetAddress: 'Warehouse #S2, Al Quoz 20C Street, Industrial Area 2',
       addressLocality: 'Dubai',
       addressRegion: 'Dubai',
       addressCountry: 'AE',

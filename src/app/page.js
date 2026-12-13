@@ -30,7 +30,7 @@ const faqs = [
   },
   {
     q: 'Where is your Mercedes workshop in Dubai?',
-    a: 'Warehouse #S2, Al Quoz 20C Street, Industrial Area 2, Dubai, UAE. We are open Monday to Saturday, 9am to 8pm.',
+    a: 'Warehouse #S2, Al Quoz 20C Street, Industrial Area 2, Dubai, UAE. We are open Monday to Saturday, 9:00 AM to 8:00 PM.',
   },
   {
     q: 'Do you install Mercedes AMG body kits and facelift conversions?',
@@ -81,17 +81,13 @@ export default function Home() {
             <h2>Precision Care for Every Mercedes.</h2>
 
             <p>
-              Looking for a reliable <strong>Mercedes garage in Dubai</strong>?{' '}
-              Welcome to our premier <strong>Mercedes workshop</strong> in Al
-              Quoz. We specialize in expert <strong>Mercedes repair</strong>,
-              routine <strong>Mercedes service</strong>, and comprehensive{' '}
-              <strong>Mercedes maintenance</strong>. Whether you need a
-              certified <strong>Mercedes specialist</strong> or a professional{' '}
-              <strong>Mercedes mechanic</strong>, our team of expert technicians{' '}
-              is here to help. As a leading{' '}
-              <strong>Mercedes technician</strong> team in Dubai, we use
-              dealer-level diagnostics for all models including AMG, G-Class,
-              S-Class, and C-Class.
+              Mercedes Garage Dubai (German Auto Expert) is an independent
+              Mercedes-Benz specialist workshop in Al Quoz Industrial Area 2,
+              Dubai. From routine A and B servicing and factory XENTRY
+              diagnostics to engine, transmission, and AC repairs, our certified
+              German car technicians care for every C-Class, E-Class, S-Class,
+              G-Class, and AMG model with genuine OEM parts and a 12-month
+              warranty.
             </p>
 
             <div className="seo-paragraph-footer">

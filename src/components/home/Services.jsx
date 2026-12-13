@@ -27,49 +27,49 @@ export default function Services() {
   const servicesData = [
     {
       title: 'Routine Maintenance',
-      description: 'Mercedes-Benz routine maintenance in Al Quoz, Dubai — oil changes, filters, fluids and scheduled Mercedes servicing.',
+      description: 'Scheduled A & B servicing in Al Quoz — synthetic oil changes, OEM filters, fluid checks, and inspections.',
       href: '/services#routine-maintenance',
       ariaLabel: 'Mercedes routine maintenance in Al Quoz Dubai',
       icon: (<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" /></svg>),
     },
     {
       title: 'Engine Diagnostics',
-      description: 'Advanced Mercedes-Benz engine diagnostics, ECU fault code reading and precision repair by specialist technicians in Al Quoz, Dubai.',
+      description: 'Dealer-level XENTRY fault reading, online SCN coding, and precision engine repair by certified specialists.',
       href: '/services',
       ariaLabel: 'Mercedes engine diagnostics in Dubai',
       icon: (<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 2v4m0 12v4M4.93 4.93l2.83 2.83m8.48 8.48l2.83 2.83M2 12h4m12 0h4M4.93 19.07l2.83-2.83m8.48-8.48l2.83-2.83" /><circle cx="12" cy="12" r="3" /></svg>),
     },
     {
       title: 'Brake Service',
-      description: 'Mercedes-Benz brake inspection, brake pad replacement, rotor servicing and brake fluid maintenance in Dubai.',
+      description: 'Complete brake inspection, pad and rotor replacement, and fluid flushes calibrated for UAE heat.',
       href: '/services#brake-repair',
       ariaLabel: 'Mercedes brake service in Dubai',
       icon: (<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10" /><circle cx="12" cy="12" r="4" /></svg>),
     },
     {
       title: 'Transmission Service',
-      description: 'Mercedes gearbox repair, transmission inspection and fluid replacement for smooth performance by Mercedes specialists in Dubai.',
+      description: '7G-Tronic and 9G-Tronic gearbox servicing, fluid flushes, and mechatronic repairs for smooth shifting.',
       href: '/services#transmission-repair',
       ariaLabel: 'Mercedes transmission and gearbox repair in Dubai',
       icon: (<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="3" /><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z" /></svg>),
     },
     {
-      title: 'Mercedes AMG Body Kits',
-      description: 'Mercedes AMG body kit installation in Dubai — G63 wide-body kits, C-Class and E-Class AMG styling, and Mercedes body kit conversion in Al Quoz.',
+      title: 'AMG Body Kits',
+      description: 'G63 wide-body kits, C-Class and E-Class AMG styling, and precision aerodynamic kit fitment in Al Quoz.',
       href: '/body-kits/amg-body-kits',
       ariaLabel: 'Mercedes AMG body kit installation in Dubai',
       icon: <span className="fw-bold">AMG</span>,
     },
     {
-      title: 'Mercedes Facelift Conversion',
-      description: 'Mercedes facelift conversion in Dubai — W205 to W206 C-Class facelift, W213 E-Class facelift, GLC facelift and AMG styling upgrades.',
+      title: 'Generational Facelift Conversions',
+      description: 'W205 to W206 C-Class, W213 E-Class, GLC, and G-Wagon facelift conversions with full electronic coding.',
       href: '/body-kits/mercedes-facelift',
       ariaLabel: 'Mercedes facelift conversion in Dubai',
       icon: <span className="fw-bold">FL</span>,
     },
     {
-      title: 'Mercedes Custom Upgrades',
-      description: 'Mercedes customization and performance upgrades in Dubai — AMG styling, exterior modifications and custom Mercedes workshop in Al Quoz.',
+      title: 'Bespoke Carbon & Custom Upgrades',
+      description: 'Pre-preg carbon fiber accents, ambient lighting retrofits, caliper painting, and custom exterior styling.',
       href: '/body-kits/custom-upgrades',
       ariaLabel: 'Mercedes custom upgrades and customization in Dubai',
       icon: <span className="fw-bold">UP</span>,
@@ -100,16 +100,15 @@ export default function Services() {
             </h2>
 
             <p className="services-paragraph">
-              Mercedes Garage Dubai provides specialist Mercedes-Benz servicing,
-              diagnostics, maintenance and repair in Al Quoz, Dubai. Explore
-              our AMG body kits, Mercedes facelift solutions and custom vehicle
-              upgrades, all focused on your Mercedes.
+              Mercedes Garage Dubai delivers specialist servicing, XENTRY
+              diagnostics, maintenance, and repairs in Al Quoz — alongside AMG
+              body kits, facelift conversions, and bespoke upgrades.
             </p>
           </div>
 
           <div className="col-lg-5 text-lg-end mt-4 mt-lg-0" data-anim="left">
             <Link href="/services" className="services-btn-primary">
-              <span>View All Mercedes Services</span>
+              <span>View All Services</span>
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" /></svg>
             </Link>
           </div>

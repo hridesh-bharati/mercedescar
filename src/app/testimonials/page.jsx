@@ -60,15 +60,15 @@ export default function Testimonials() {
   // ✅ Review + AggregateRating schema — Google SERP stars
   const reviewJsonLd = {
     '@context': 'https://schema.org',
-    '@type': 'AutoRepair',
+    '@type': ['AutoRepair', 'LocalBusiness'],
     '@id': `${SITE_URL}/#business`,
     name: SITE_NAME,
     url: SITE_URL,
-    telephone: '+971567888808',
+    telephone: '+971 56 788 8808',
     image: `${SITE_URL}/images/logo.avif`,
     address: {
       '@type': 'PostalAddress',
-      streetAddress: 'Warehouse #S2, Al Quoz 20C Street Industrial Area 2',
+      streetAddress: 'Warehouse #S2, Al Quoz 20C Street, Industrial Area 2',
       addressLocality: 'Dubai',
       addressRegion: 'Dubai',
       addressCountry: 'AE',
@@ -92,7 +92,7 @@ export default function Testimonials() {
       reviewBody: t.text,
       itemReviewed: {
         '@id': `${SITE_URL}/#business`,
-        '@type': 'AutoRepair',
+        '@type': ['AutoRepair', 'LocalBusiness'],
         name: SITE_NAME,
       },
     })),

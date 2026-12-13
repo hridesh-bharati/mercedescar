@@ -578,7 +578,7 @@ export default function CarClassClient({ initialData, initialList, slug }) {
                     </div>
                     <div className="d-flex align-items-start gap-2">
                       <MapPin size={14} className="text-danger mt-1" aria-hidden="true" />
-                      <span>Warehouse #S2, Al Quoz 20C Street, Industrial Area 2, Dubai</span>
+                      <span>Warehouse #S2, Al Quoz 20C Street, Industrial Area 2, Dubai, UAE</span>
                     </div>
                   </div>
                 </div>
