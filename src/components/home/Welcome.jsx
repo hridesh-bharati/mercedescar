@@ -6,10 +6,10 @@ import './Welcome.css';
 
 export default function Welcome() {
   const benefits = [
-    'Free Annual Mercedes Safety Analysis',
-    'Free Mercedes Car Wash',
-    'Complimentary AMG Upgrades',
-    '15% Discount on All Painting',
+    'Free Annual Safety Analysis',
+    'Complimentary Car Wash',
+    'Priority AMG & Styling Consultations',
+    '15% Discount on Paint Booth Work',
   ];
 
   return (
@@ -41,16 +41,16 @@ export default function Welcome() {
 
             {/* Paragraph */}
             <p className="welcome-paragraph" data-aos="fade-up" data-anim-delay="300">
-              Mercedes Garage Dubai provides specialist Mercedes-Benz repair,
-              maintenance and diagnostics at our workshop in Al Quoz. From
-              routine Mercedes servicing to advanced engine and transmission
-              repair, our certified technicians ensure your Mercedes receives
-              the care it deserves — keeping you safely on the road across Dubai.
+              Mercedes Garage Dubai provides specialist diagnostics, scheduled
+              servicing, and mechanical repairs at our Al Quoz workshop. From
+              routine maintenance to engine and transmission rebuilds, our
+              certified German car technicians keep your vehicle performing
+              safely across Dubai.
             </p>
 
             {/* Subheading */}
             <h3 className="welcome-subheading" data-aos="fade-up" data-anim-delay="400">
-              Enjoy Exclusive Mercedes Membership Benefits
+              Exclusive Membership Benefits
             </h3>
 
             {/* Benefits Grid (Staggered animation) */}

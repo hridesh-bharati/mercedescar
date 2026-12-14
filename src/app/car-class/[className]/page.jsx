@@ -167,17 +167,17 @@ export default async function Page({ params }) {
 
   // ✅ AutoRepair — full NAP + @id
   const autoRepair = {
-    '@type': 'AutoRepair',
+    '@type': ['AutoRepair', 'LocalBusiness'],
     '@id': `${SITE_URL}/#business`,
     name: SITE_NAME,
     alternateName: 'German Auto Expert',
     url: `${SITE_URL}/`,
-    telephone: '+971567888808',
+    telephone: '+971 56 788 8808',
     email: 'info@mercedesgaragedubai.com',
     image: `${SITE_URL}/images/logo.avif`,
     address: {
       '@type': 'PostalAddress',
-      streetAddress: 'Warehouse #S2, Al Quoz 20C Street Industrial Area 2',
+      streetAddress: 'Warehouse #S2, Al Quoz 20C Street, Industrial Area 2',
       addressLocality: 'Dubai',
       addressRegion: 'Dubai',
       addressCountry: 'AE',

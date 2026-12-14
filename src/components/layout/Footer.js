@@ -181,7 +181,7 @@ export default function Footer() {
             <ul className="list-unstyled d-flex flex-column gap-2 small mb-0 text-light opacity-75">
               <li className="d-flex align-items-start gap-2">
                 <MapPin size={15} className="text-danger mt-1 flex-shrink-0" aria-hidden="true" />
-                <span>Warehouse #S2, Al Quoz 20C Street, Industrial Area 2, Dubai</span>
+                <span>Warehouse #S2, Al Quoz 20C Street, Industrial Area 2, Dubai, UAE</span>
               </li>
               <li className="d-flex align-items-center gap-2">
                 <Phone size={15} className="text-danger flex-shrink-0" aria-hidden="true" />

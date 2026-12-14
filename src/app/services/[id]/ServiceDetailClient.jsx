@@ -178,7 +178,7 @@ export default function ServiceDetailClient({ initialService }) {
                       Where is your Mercedes garage located in Dubai?
                     </summary>
                     <p className="mt-2 mb-0 small text-secondary">
-                      Mercedes Garage Dubai is located at Warehouse #S2, Al Quoz 20C Street, Industrial Area 2, Dubai, open Monday to Saturday from 9:00 AM to 8:00 PM.
+                      Mercedes Garage Dubai is located at Warehouse #S2, Al Quoz 20C Street, Industrial Area 2, Dubai, UAE, open Monday to Saturday from 9:00 AM to 8:00 PM.
                     </p>
                   </details>
                 </div>

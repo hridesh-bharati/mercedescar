@@ -112,7 +112,7 @@ export default function RecentPosts() {
           <div className="col-12 col-lg-8">
             <div data-anim="up">
               <h2 id="recent-posts-heading" className="recent-posts-heading">
-                Latest Mercedes Services & Workshop Updates in Dubai
+                Latest Workshop Services & Updates in Dubai
               </h2>
               <div className="recent-posts-underline" aria-hidden="true"></div>
             </div>
@@ -240,12 +240,11 @@ export default function RecentPosts() {
                   aria-hidden="true"
                 />
                 <h3 className="fw-bold text-dark mb-0 fs-6">
-                  Search Mercedes Services
+                  Filter Services
                 </h3>
               </div>
               <p className="text-muted small mt-2 mb-3">
-                Find specific workshop updates, Mercedes services or repairs
-                quickly.
+                Search workshop updates, repairs, or model-specific services.
               </p>
 
               <div className="position-relative">

@@ -465,7 +465,7 @@ export default function AboutClient({ faqs = [] }) {
                     </small>
                     <b className="fs-6">
                       Warehouse #S2, Al Quoz 20C Street, Industrial Area 2,
-                      Dubai
+                      Dubai, UAE
                     </b>
                   </div>
                 </a>

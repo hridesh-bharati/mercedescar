@@ -44,9 +44,9 @@ export default function Process() {
 
   const steps = [
     {
-      title: 'Mercedes Inspection',
+      title: 'XENTRY Inspection & Diagnosis',
       description:
-        'Detailed multi-point analysis of your Mercedes by our certified technicians.',
+        'Detailed multi-point inspection using official factory diagnostic scanners.',
       icon: (
         <svg
           width="26"
@@ -69,7 +69,7 @@ export default function Process() {
     {
       title: 'Transparent Estimation',
       description:
-        'Clear, itemized Mercedes pricing — no surprises, no hidden charges.',
+        'Clear, itemized repair estimate — no surprises, no hidden charges.',
       icon: (
         <svg
           width="26"
@@ -90,9 +90,9 @@ export default function Process() {
       ),
     },
     {
-      title: 'Expert Mercedes Repair',
+      title: 'Factory-Spec OEM Repair',
       description:
-        'Precision service using genuine Mercedes parts and advanced tooling.',
+        'Precision mechanical and electrical work using genuine OEM parts and tooling.',
       icon: (
         <svg
           width="26"
@@ -164,15 +164,15 @@ export default function Process() {
 
           {/* ✅ PDF keyword H2 */}
           <h2 id="process-heading" className="process-heading">
-            Our 4-Step Mercedes Repair Process
+            Our 4-Step Repair Process
             <span className="process-heading-accent">
               in Al Quoz, Dubai
             </span>
           </h2>
           <p className="process-paragraph">
-            From the first inspection to the final road test, every step is
-            designed to give you confidence, clarity and a perfectly tuned
-            Mercedes in Dubai.
+            From the initial XENTRY scan to the final road test, every step is
+            built for clarity, precision, and lasting reliability on Dubai
+            roads.
           </p>
         </div>
 

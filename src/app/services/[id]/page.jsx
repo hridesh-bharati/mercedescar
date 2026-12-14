@@ -145,7 +145,7 @@ export default async function Page({ params }) {
         name: 'Where is your Mercedes garage located in Dubai?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Mercedes Garage Dubai is located at Warehouse #S2, Al Quoz 20C Street, Industrial Area 2, Dubai, open Monday to Saturday from 9:00 AM to 8:00 PM.',
+          text: 'Mercedes Garage Dubai is located at Warehouse #S2, Al Quoz 20C Street, Industrial Area 2, Dubai, UAE, open Monday to Saturday from 9:00 AM to 8:00 PM.',
         },
       },
     ],
@@ -155,17 +155,17 @@ export default async function Page({ params }) {
     '@context': 'https://schema.org',
     '@graph': [
       {
-        '@type': 'AutoRepair',
+        '@type': ['AutoRepair', 'LocalBusiness'],
         '@id': `${SITE_URL}/#business`,
         name: SITE_NAME,
         alternateName: 'German Auto Expert',
         url: SITE_URL,
-        telephone: '+971567888808',
+        telephone: '+971 56 788 8808',
         email: 'info@mercedesgaragedubai.com',
         image: `${SITE_URL}/images/logo.avif`,
         address: {
           '@type': 'PostalAddress',
-          streetAddress: 'Warehouse #S2, Al Quoz 20C Street Industrial Area 2',
+          streetAddress: 'Warehouse #S2, Al Quoz 20C Street, Industrial Area 2',
           addressLocality: 'Dubai',
           addressRegion: 'Dubai',
           addressCountry: 'AE',
