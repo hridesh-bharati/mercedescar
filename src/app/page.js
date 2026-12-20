@@ -12,7 +12,6 @@ import RecentPosts from '@/components/recent-post/RecentPost';
 import Welcome from '@/components/home/Welcome';
 import Preloader from '@/components/layout/PreLoader';
 import OfferBanner from '../components/home/OfferBanner';
-import './SeoParagraph.css';
 
 export const metadata = {
   title: 'Mercedes Garage Dubai | Specialist Workshop',
@@ -67,7 +66,7 @@ export default function Home() {
       <Header />
 
       <Hero />
-      <OfferBanner href="/contact-us" />
+      <OfferBanner />
       <FeatureBar />
 
       {/* PREMIUM SEO PARAGRAPH */}
