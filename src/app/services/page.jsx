@@ -15,7 +15,7 @@ const SITE_NAME = 'Mercedes Garage Dubai';
 
 // ✅ PDF-mapped SEO Metadata - Fixed lengths (Title < 60, Desc < 155)
 export const metadata = {
-  title: 'Mercedes Services Dubai | Repair & Maintenance', // 47 chars
+  title: { absolute: 'Mercedes Services Dubai | Repair & Maintenance' },
   description: 'Mercedes repair, diagnostics and maintenance in Al Quoz, Dubai. Engine, brake, transmission, AC and electrical service by certified specialists.', // 146 chars
   alternates: { canonical: `${SITE_URL}/services` },
   openGraph: {
@@ -106,12 +106,12 @@ export default async function ServicesPage() {
       '@type': 'OfferCatalog',
       name: 'Mercedes Services',
       itemListElement: [
-        { '@type': 'Offer', price: '', priceCurrency: 'AED', itemOffered: { '@type': 'Service', name: 'Mercedes Engine Repair' } },
-        { '@type': 'Offer', price: '', priceCurrency: 'AED', itemOffered: { '@type': 'Service', name: 'Mercedes Transmission Repair' } },
-        { '@type': 'Offer', price: '', priceCurrency: 'AED', itemOffered: { '@type': 'Service', name: 'Mercedes Brake Service' } },
-        { '@type': 'Offer', price: '', priceCurrency: 'AED', itemOffered: { '@type': 'Service', name: 'Mercedes AC Repair' } },
-        { '@type': 'Offer', price: '', priceCurrency: 'AED', itemOffered: { '@type': 'Service', name: 'Mercedes Diagnostics' } },
-        { '@type': 'Offer', price: '', priceCurrency: 'AED', itemOffered: { '@type': 'Service', name: 'Mercedes Electrical Repair' } },
+        { '@type': 'Offer', price: '500', priceCurrency: 'AED', itemOffered: { '@type': 'Service', name: 'Mercedes Engine Repair' } },
+        { '@type': 'Offer', price: '500', priceCurrency: 'AED', itemOffered: { '@type': 'Service', name: 'Mercedes Transmission Repair' } },
+        { '@type': 'Offer', price: '500', priceCurrency: 'AED', itemOffered: { '@type': 'Service', name: 'Mercedes Brake Service' } },
+        { '@type': 'Offer', price: '500', priceCurrency: 'AED', itemOffered: { '@type': 'Service', name: 'Mercedes AC Repair' } },
+        { '@type': 'Offer', price: '350', priceCurrency: 'AED', itemOffered: { '@type': 'Service', name: 'Mercedes Diagnostics' } },
+        { '@type': 'Offer', price: '500', priceCurrency: 'AED', itemOffered: { '@type': 'Service', name: 'Mercedes Electrical Repair' } },
       ],
     },
   };
@@ -207,7 +207,7 @@ export default async function ServicesPage() {
                   Trusted Mercedes Garage &amp; Specialist Workshop in Dubai
                 </h2>
                 <p className="text-secondary mb-3" style={{ lineHeight: 1.75 }}>
-                  As a dedicated Mercedes garage and independent Mercedes workshop in Al Quoz Industrial Area 2, every Mercedes repair, scheduled Mercedes service, and preventive Mercedes maintenance job is handled exclusively by a certified Mercedes specialist, master Mercedes mechanic, and factory-trained Mercedes technician.
+                  At our independent Mercedes garage and Al Quoz Industrial Area 2 workshop, certified mechanics and factory-trained technicians handle everything from routine Service A/B maintenance to complex mechanical and electrical repairs using genuine OEM parts.
                 </p>
                 <p className="text-secondary mb-0" style={{ lineHeight: 1.75 }}>
                   From dealer-level XENTRY diagnostics with online SCN coding to AIRMATIC suspension, 7G/9G-Tronic transmission rebuilds, and Dubai summer AC repair, we back all workmanship and genuine OEM parts with a 12-month warranty.

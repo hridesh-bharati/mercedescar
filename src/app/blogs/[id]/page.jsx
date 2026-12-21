@@ -27,23 +27,26 @@ export async function generateMetadata({ params }) {
     return { title: 'Blog Not Found' };
   }
 
-  const title = blog.title
-    ? `${blog.title} | Mercedes Garage Dubai Blog`
-    : `Mercedes Blog | ${SITE_NAME}`;
+  const baseTitle = (blog.title || 'Mercedes Maintenance Guide').trim();
+  const shortTitle =
+    baseTitle.length > 35
+      ? `${baseTitle.slice(0, 34).replace(/\s+\S*$/, '')}…`
+      : baseTitle;
+  const title = `${shortTitle} | Mercedes Garage Dubai`;
 
-  const rawDesc = blog.content || '';
+  const rawDesc = (blog.content || '').trim().replace(/\s+/g, ' ');
+  const fallbackDesc = `${baseTitle} — Expert Mercedes-Benz maintenance and diagnostic tips from MercedesGarageDubai in Al Quoz, UAE.`;
+  const descSource = rawDesc.length >= 70 ? rawDesc : fallbackDesc;
   const description =
-    rawDesc
-      .trim()
-      .replace(/\s+/g, ' ')
-      .slice(0, 152)
-      .replace(/\s+\S*$/, '') + '…';
+    descSource.length > 155
+      ? descSource.slice(0, 152).replace(/\s+\S*$/, '') + '…'
+      : descSource;
 
   const image =
     blog.imageUrl || blog.image || `${SITE_URL}/images/servicesman.avif`;
 
   return {
-    title,
+    title: { absolute: title },
     description,
     alternates: { canonical: `${SITE_URL}/blogs/${resolvedParams.id}` },
     openGraph: {

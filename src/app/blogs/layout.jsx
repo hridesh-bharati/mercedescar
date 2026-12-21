@@ -3,7 +3,7 @@
 const SITE_URL = 'https://www.mercedesgaragedubai.com';
 
 export const metadata = {
-  title: 'Mercedes-Benz Blogs & Guides | Mercedes Garage Dubai',
+  title: { absolute: 'Mercedes Blogs & Guides Dubai | MercedesGarageDubai' },
 
   description:
     'Read expert Mercedes-Benz repair, maintenance and modification guides from our Al Quoz, Dubai workshop. Explore diagnostics, servicing and AMG upgrades.',

@@ -670,6 +670,40 @@ export default function AboutClient({ faqs = [] }) {
                 </div>
               </div>
             </div>
+
+            {/* Dubai Coverage & Quick Workshop Directory */}
+            <div className="row mt-5">
+              <div className="col-12">
+                <div className="p-4 p-md-5 rounded-4 bg-white shadow-sm border text-start">
+                  <h2 className="fw-bold text-dark fs-4 mb-3">
+                    Serving Owners Across Dubai, Sharjah &amp; the UAE Since 2010
+                  </h2>
+                  <p className="text-secondary small mb-3" style={{ lineHeight: '1.75' }}>
+                    Operating from Warehouse #S2, Al Quoz 20C Street, Industrial Area 2, Mercedes Garage Dubai (German Auto Expert) combines factory XENTRY DAS diagnostics, online SCN coding, an in-house paint booth, and dedicated mechanical bays for Mercedes-Benz, AMG, Maybach, and EQ models.
+                  </p>
+                  <p className="text-secondary small mb-4" style={{ lineHeight: '1.75' }}>
+                    We regularly collect and service vehicles from Downtown Dubai, Dubai Marina, Palm Jumeirah, DIFC, Business Bay, Jumeirah, Dubai Hills Estate, and Arabian Ranches—offering itemized AED estimates and a 12-month warranty on every genuine OEM repair.
+                  </p>
+                  <div className="d-flex flex-wrap gap-2">
+                    <Link href="/services" className="btn btn-danger btn-sm rounded-pill px-3 fw-bold">
+                      Explore Services
+                    </Link>
+                    <Link href="/car-class/all" className="btn btn-outline-dark btn-sm rounded-pill px-3 fw-bold">
+                      Car Class Directory
+                    </Link>
+                    <Link href="/body-kits/mercedes-facelift" className="btn btn-outline-dark btn-sm rounded-pill px-3 fw-bold">
+                      Facelift Conversions
+                    </Link>
+                    <Link href="/testimonials" className="btn btn-outline-dark btn-sm rounded-pill px-3 fw-bold">
+                      Customer Reviews
+                    </Link>
+                    <Link href="/contact-us" className="btn btn-outline-danger btn-sm rounded-pill px-3 fw-bold">
+                      Book Appointment
+                    </Link>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
         </section>
       </main>

@@ -107,9 +107,18 @@ export async function generateMetadata({ params }) {
   if (!data) return { title: 'Car Class Not Found' };
 
   const formatted = data.className || className.replace(/-/g, ' ').toUpperCase();
+  const rawTitle = (
+    data.seoTitle || `Mercedes ${formatted} Service Dubai | ${SITE_NAME}`
+  )
+    .replace(/\s*\|\s*Mercedes Garage Dubai\s*\|\s*Mercedes Garage Dubai$/i, '')
+    .trim();
   const title =
-    data.seoTitle ||
-    `Mercedes ${formatted} Service & Repair Dubai | ${SITE_NAME}`;
+    rawTitle.length > 60
+      ? rawTitle
+          .replace(/\s*\|\s*Mercedes Garage Dubai$/i, '')
+          .slice(0, 58)
+          .trim()
+      : rawTitle;
   const description =
     data.seoDescription ||
     `Professional Mercedes ${formatted} servicing, maintenance and repair in Al Quoz, Dubai. Certified technicians, genuine parts and transparent pricing.`;
@@ -119,7 +128,7 @@ export async function generateMetadata({ params }) {
   const canonicalUrl = `${SITE_URL}/car-class/${className}`;
 
   return {
-    title,
+    title: { absolute: title },
     description,
     alternates: { canonical: canonicalUrl },
     openGraph: {

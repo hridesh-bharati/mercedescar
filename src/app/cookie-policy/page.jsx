@@ -3,9 +3,10 @@ import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 
 export const metadata = {
-  title: 'Cookie Policy | Mercedes Garage Dubai',
-  description: 'Cookie policy for Mercedes Garage Dubai — how we use cookies on our website.',
+  title: 'Cookie Policy',
+  description: 'Cookie policy for Mercedes Garage Dubai — how cookies and analytics are used on our UAE automotive workshop website.',
   alternates: { canonical: 'https://www.mercedesgaragedubai.com/cookie-policy' },
+  robots: { index: false, follow: true },
 };
 
 export default function CookiePolicy() {

@@ -61,6 +61,12 @@ export const metadata = {
   verification: {
     google: '81DlaGd_JjkgQ3rqAKKiqknev76jOg2BovWV-qkUObk',
   },
+  other: {
+    'geo.region': 'AE-DU',
+    'geo.placename': 'Dubai, United Arab Emirates',
+    'geo.position': '25.1321;55.2352',
+    ICBM: '25.1321, 55.2352',
+  },
 };
 
 export default function RootLayout({ children }) {
@@ -69,7 +75,7 @@ export default function RootLayout({ children }) {
     '@type': ['AutoRepair', 'LocalBusiness'],
     '@id': `${SITE_URL}/#business`,
     name: 'Mercedes Garage Dubai',
-    alternateName: 'German Auto Expert',
+    alternateName: ['MercedesGarageDubai', 'German Auto Expert'],
     image: `${SITE_URL}/images/logo.avif`,
     url: SITE_URL,
     telephone: '+971 56 788 8808',
@@ -103,6 +109,7 @@ export default function RootLayout({ children }) {
     currenciesAccepted: 'AED',
     paymentAccepted: 'Cash, Credit Card, Debit Card, Apple Pay, Bank Transfer',
     areaServed: [
+      { '@type': 'Country', name: 'United Arab Emirates' },
       { '@type': 'City', name: 'Dubai' },
       { '@type': 'Place', name: 'Al Quoz' },
       { '@type': 'Place', name: 'Downtown Dubai' },
@@ -112,6 +119,10 @@ export default function RootLayout({ children }) {
       { '@type': 'Place', name: 'Palm Jumeirah' },
       { '@type': 'Place', name: 'DIFC' },
       { '@type': 'Place', name: 'Dubai Hills Estate' },
+      { '@type': 'Place', name: 'Arabian Ranches' },
+      { '@type': 'Place', name: 'Al Barsha' },
+      { '@type': 'City', name: 'Sharjah' },
+      { '@type': 'City', name: 'Abu Dhabi' },
     ],
     sameAs: [
       'https://www.facebook.com/mercedesgaragedubai',
@@ -120,7 +131,7 @@ export default function RootLayout({ children }) {
   };
 
   return (
-    <html lang="en" data-scroll-behavior="smooth">
+    <html lang="en-AE" data-scroll-behavior="smooth">
       <head>
         <link
           rel="alternate"

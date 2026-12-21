@@ -161,48 +161,49 @@ const getStaticPageContent = (slug, title = '') => {
 };
 
 async function getItem(slug) {
+  let found = null;
   try {
     const res = await dbService.getAll('body_kits_upgrades');
 
-    if (!res.success || !res.data) return null;
+    if (res.success && res.data) {
+      const dataList = Array.isArray(res.data)
+        ? res.data
+        : Object.keys(res.data).map((k) => ({ id: k, ...res.data[k] }));
 
-    const dataList = Array.isArray(res.data)
-      ? res.data
-      : Object.keys(res.data).map((k) => ({ id: k, ...res.data[k] }));
-
-    const found = dataList.find(
-      (i) =>
-        i.slug === slug ||
-        i.id === slug ||
-        slugify(i.title) === slug ||
-        (slug === 'amg-body-kits' && i.category?.toLowerCase().includes('amg')) ||
-        (slug === 'mercedes-facelift' &&
-          i.category?.toLowerCase().includes('facelift')) ||
-        (slug === 'custom-upgrades' &&
-          i.category?.toLowerCase().includes('custom'))
-    );
-
-    const staticMeta = getStaticPageContent(slug, found?.title);
-
-    if (found) {
-      return { ...found, ...staticMeta };
+        found = dataList.find(
+          (i) =>
+            i.slug === slug ||
+            i.id === slug ||
+            slugify(i.title) === slug ||
+            (slug === 'amg-body-kits' && i.category?.toLowerCase().includes('amg')) ||
+            (slug === 'mercedes-facelift' &&
+              i.category?.toLowerCase().includes('facelift')) ||
+            (slug === 'custom-upgrades' &&
+              i.category?.toLowerCase().includes('custom'))
+        );
+      }
+    } catch (err) {
+      console.error('Body kit fetch error:', err);
     }
-
-    const fallbackTitle = slug.replace(/-/g, ' ');
-
-    return {
-      title: fallbackTitle.toUpperCase(),
-      category: 'Body Kits & Upgrades',
-      tagline: 'Elite Mercedes-Benz Upgrades in Al Quoz, Dubai',
-      desc: 'Transform your Mercedes with professional installation services at Mercedes Garage Dubai.',
-      imageUrl: '/images/car-class.png',
-      imageUrls: ['/images/car-class.png'],
-      ...staticMeta,
-    };
-  } catch (err) {
-    console.error('Body kit fetch error:', err);
-    return null;
   }
+
+  const staticMeta = getStaticPageContent(slug, found?.title);
+
+  if (found) {
+    return { ...found, ...staticMeta };
+  }
+
+  const fallbackTitle = slug.replace(/-/g, ' ');
+
+  return {
+    title: fallbackTitle.toUpperCase(),
+    category: 'Body Kits & Upgrades',
+    tagline: 'Elite Mercedes-Benz Upgrades in Al Quoz, Dubai',
+    desc: 'Transform your Mercedes with professional installation services at Mercedes Garage Dubai.',
+    imageUrl: '/images/car-class.avif',
+    imageUrls: ['/images/car-class.avif'],
+    ...staticMeta,
+  };
 }
 
 export async function generateMetadata({ params }) {
@@ -216,15 +217,28 @@ export async function generateMetadata({ params }) {
     ? item.imageUrls
     : [item.imageUrl || `${SITE_URL}/images/car-class.avif`];
 
+  const rawTitle = item.seoTitle || `Mercedes ${item.title || 'Body Kit'} | Dubai`;
+  const finalTitle =
+    rawTitle.length <= 60
+      ? rawTitle
+      : `${rawTitle.slice(0, 52).replace(/\s+\S*$/, '')} | Dubai`;
+  const rawDesc = (item.seoDescription || '').trim().replace(/\s+/g, ' ');
+  const finalDesc =
+    rawDesc.length >= 70
+      ? rawDesc.length <= 155
+        ? rawDesc
+        : rawDesc.slice(0, 152).replace(/\s+\S*$/, '') + '…'
+      : `Specialist Mercedes-Benz ${item.title || 'body kit upgrade'} in Al Quoz, Dubai by certified technicians at ${SITE_NAME}.`;
+
   return {
-    title: item.seoTitle,
-    description: item.seoDescription,
+    title: { absolute: finalTitle },
+    description: finalDesc,
     alternates: {
       canonical: `${SITE_URL}/body-kits/${slug}`,
     },
     openGraph: {
-      title: item.seoTitle,
-      description: item.seoDescription,
+      title: finalTitle,
+      description: finalDesc,
       url: `${SITE_URL}/body-kits/${slug}`,
       siteName: SITE_NAME,
       images: images.map((url) => ({
@@ -238,8 +252,8 @@ export async function generateMetadata({ params }) {
     },
     twitter: {
       card: 'summary_large_image',
-      title: item.seoTitle,
-      description: item.seoDescription,
+      title: finalTitle,
+      description: finalDesc,
       images,
     },
     robots: { index: true, follow: true },
@@ -412,10 +426,12 @@ export default async function BodyKitsDetailPage({ params }) {
             <Image
               src={defaultHeroImage}
               alt={`Mercedes ${item.title} — Mercedes Garage Dubai`}
-              fill
+              width={1200}
+              height={630}
               className={styles.heroImage}
+              style={{ width: '100%', height: '100%', objectFit: 'cover' }}
               priority
-              sizes="(max-width: 768px) 100vw, (max-width: 1200px) 100vw, 100vw"
+              sizes="100vw"
               quality={75}
             />
           </div>

@@ -93,9 +93,10 @@ export default function GalleryClient({ albums }) {
                   <Image
                     src={coverImg}
                     alt={altText}
-                    fill
-                    className="object-fit-cover"
-                    sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                    width={416}
+                    height={240}
+                    className="w-100 h-100 object-fit-cover"
+                    sizes="(max-width: 767px) 94vw, (max-width: 1199px) 46vw, 416px"
                     priority={index < 3}
                     loading={index < 3 ? 'eager' : 'lazy'}
                   />
@@ -104,10 +105,9 @@ export default function GalleryClient({ albums }) {
                   </span>
                 </div>
                 <div className="p-3 bg-white text-start">
-                  {/* ✅ SEO FIX: H3 changed to H4 (Since no H2 present before it) */}
-                  <h4 className="fw-bold text-dark mb-1 fs-6">
+                  <h3 className="fw-bold text-dark mb-1 fs-6">
                     {album.title}
-                  </h4>
+                  </h3>
                   <span
                     className="text-muted small"
                     style={{ fontSize: '0.75rem' }}

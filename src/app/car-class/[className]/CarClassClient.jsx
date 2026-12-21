@@ -144,15 +144,24 @@ export default function CarClassClient({ initialData, initialList, slug }) {
 
           <div className="container py-4 py-md-5">
             {allClasses.length === 0 ? (
-              <div className="text-center py-5 bg-white rounded-4 border p-4">
+              <div className="text-center py-5 bg-white rounded-4 border p-4 mb-5">
                 <Car size={48} className="text-muted opacity-50 mb-3" aria-hidden="true" />
-                <h2 className="fw-bold text-dark fs-5">No Mercedes Car Classes Found</h2>
+                <h2 className="fw-bold text-dark fs-5">Explore All Mercedes-Benz Car Class Divisions</h2>
+                <p className="text-muted small mx-auto mb-3" style={{ maxWidth: '580px' }}>
+                  Select a specialized division from G-Class, S-Class, C-Class, E-Class, Maybach, and Mercedes-AMG in Al Quoz, Dubai.
+                </p>
+                <div className="d-flex justify-content-center gap-2 flex-wrap">
+                  <Link href="/car-class/g-class" className="btn btn-outline-dark btn-sm rounded-pill px-3 fw-bold">G-Class</Link>
+                  <Link href="/car-class/s-class" className="btn btn-outline-dark btn-sm rounded-pill px-3 fw-bold">S-Class</Link>
+                  <Link href="/car-class/c-class" className="btn btn-outline-dark btn-sm rounded-pill px-3 fw-bold">C-Class</Link>
+                  <Link href="/car-class/amg" className="btn btn-danger btn-sm rounded-pill px-3 fw-bold">AMG Series</Link>
+                </div>
               </div>
             ) : (
-              <div className="row g-3 g-md-4">
+              <div className="row g-3 g-md-4 mb-5">
                 {allClasses.map((item, idx) => {
                   const urlSlug = item.slug || slugify(item.className);
-                  const cardImg = item.imageUrl || item.imageUrls?.[0] || '/images/car-class.png';
+                  const cardImg = item.imageUrl || item.imageUrls?.[0] || '/images/car-class.avif';
                   return (
                     <div className="col-12 col-md-6 col-lg-4" key={item.id || idx}>
                       <div className="card border-0 shadow-sm rounded-4 overflow-hidden h-100 bg-white">
@@ -160,9 +169,10 @@ export default function CarClassClient({ initialData, initialList, slug }) {
                           <Image
                             src={cardImg}
                             alt={`Mercedes ${item.className} service at our Al Quoz Dubai workshop`}
-                            fill
-                            className="object-fit-cover"
-                            sizes="(max-width: 768px) 100vw, (max-width: 992px) 50vw, 33vw"
+                            width={416}
+                            height={220}
+                            className="w-100 h-100 object-fit-cover"
+                            sizes="(max-width: 767px) 94vw, (max-width: 991px) 46vw, 416px"
                             quality={70}
                             priority={idx < 3}
                           />
@@ -198,6 +208,55 @@ export default function CarClassClient({ initialData, initialList, slug }) {
                 })}
               </div>
             )}
+
+            <section className="p-4 p-md-5 rounded-4 bg-white shadow-sm border text-start">
+              <div className="row g-4">
+                <div className="col-lg-7">
+                  <h2 className="fw-bold text-dark fs-4 mb-3">
+                    Dedicated Service Bays by Chassis &amp; Powertrain in Dubai
+                  </h2>
+                  <p className="text-secondary small mb-3" style={{ lineHeight: '1.75' }}>
+                    Each Mercedes-Benz generation carries distinct engineering requirements—from 4MATIC transfer cases and heavy-duty suspension on G63 AMG SUVs to V8/V12 biturbo cooling circuits on S-Class and Maybach sedans, dual-clutch gearboxes on compact A-Class and CLA models, and high-voltage battery thermal checks on EQ models.
+                  </p>
+                  <p className="text-secondary small mb-4" style={{ lineHeight: '1.75' }}>
+                    At Mercedes Garage Dubai (Warehouse #S2, Al Quoz 20C Street, Industrial Area 2), our technicians pair official XENTRY DAS diagnostics and online SCN coding with genuine OEM parts and a 12-month warranty for owners across Dubai, Sharjah, and Abu Dhabi. Extreme 45°C–50°C UAE ambient temperatures demand specialized preventive care across every chassis: pressurized cooling checks, R134a and R1234yf AC condenser service, genuine MB 229.5 / 229.51 synthetic oil intervals, 722.9 and 725.0 gearbox fluid flushes, and air-suspension strut calibration. Transparent itemized AED estimates are always approved prior to work, with same-day recovery available from Dubai Marina, Downtown Dubai, Palm Jumeirah, Business Bay, DIFC, and Arabian Ranches. Whether you own a daily sedan or a high-output twin-turbocharged AMG SUV, our team maintains full service logs and dealer-level calibration accuracy.
+                  </p>
+                  <div className="d-flex flex-wrap gap-2">
+                    <Link href="/services" className="btn btn-danger btn-sm rounded-pill px-3 fw-bold">
+                      All Repair Services
+                    </Link>
+                    <Link href="/models" className="btn btn-outline-dark btn-sm rounded-pill px-3 fw-bold">
+                      Models Catalog
+                    </Link>
+                    <Link href="/body-kits/amg-body-kits" className="btn btn-outline-dark btn-sm rounded-pill px-3 fw-bold">
+                      AMG Body Kits
+                    </Link>
+                    <Link href="/contact-us" className="btn btn-outline-danger btn-sm rounded-pill px-3 fw-bold">
+                      Book Appointment
+                    </Link>
+                  </div>
+                </div>
+                <div className="col-lg-5">
+                  <div className="p-4 rounded-4 bg-light border h-100">
+                    <h2 className="fw-bold text-dark fs-5 mb-3">
+                      Class Service Questions
+                    </h2>
+                    <h3 className="fw-bold text-dark fs-6 mb-1">
+                      Do you provide pickup across Dubai &amp; the UAE?
+                    </h3>
+                    <p className="text-secondary small mb-3">
+                      Yes. Flatbed recovery and doorstep pickup are available from Downtown Dubai, Dubai Marina, Palm Jumeirah, DIFC, and Dubai Hills Estate.
+                    </p>
+                    <h3 className="fw-bold text-dark fs-6 mb-1">
+                      How much do routine A and B services cost?
+                    </h3>
+                    <p className="text-secondary small mb-0">
+                      Maintenance packages typically range from AED 500 to AED 15,000 depending on model and OEM parts, with itemized quotes approved upfront.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </section>
           </div>
         </main>
         <Footer />
@@ -214,7 +273,7 @@ export default function CarClassClient({ initialData, initialList, slug }) {
           <div className="container text-center py-5">
             <Car size={64} className="text-danger opacity-50 mb-4" aria-hidden="true" />
             <h1 className="fw-bold text-dark mb-3">Mercedes Class Not Found</h1>
-            <p className="text-muted mb-4">We couldn't find a service page for &ldquo;{classNameFormatted}&rdquo;.</p>
+            <p className="text-muted mb-4">We couldn&apos;t find a service page for &ldquo;{classNameFormatted}&rdquo;.</p>
             <Link href="/car-class/all" className="btn btn-danger rounded-pill px-4 fw-bold">
               View All Classes
             </Link>
@@ -225,7 +284,7 @@ export default function CarClassClient({ initialData, initialList, slug }) {
     );
   }
 
-  const heroImage = modelData.imageUrl || modelData.imageUrls?.[0] || '/images/car-class.png';
+  const heroImage = modelData.imageUrl || modelData.imageUrls?.[0] || '/images/car-class.avif';
   const h1Text = modelData.h1 || `Mercedes ${classNameFormatted} Service and Repair in Dubai`;
   const introText = modelData.heroIntro || modelData.desc || `Professional Mercedes ${classNameFormatted} servicing in Dubai.`;
   const contentSections = modelData.contentSections || [];
@@ -332,9 +391,10 @@ export default function CarClassClient({ initialData, initialList, slug }) {
                   <Image
                     src={heroImage}
                     alt={`Certified technicians servicing Mercedes ${classNameFormatted} in Dubai`}
-                    fill
-                    className="object-fit-cover"
-                    sizes="(max-width: 992px) 100vw, 800px"
+                    width={800}
+                    height={380}
+                    className="w-100 h-100 object-fit-cover"
+                    sizes="(max-width: 991px) 94vw, 800px"
                     quality={70}
                   />
                 </div>
@@ -580,6 +640,12 @@ export default function CarClassClient({ initialData, initialList, slug }) {
                       <MapPin size={14} className="text-danger mt-1" aria-hidden="true" />
                       <span>Warehouse #S2, Al Quoz 20C Street, Industrial Area 2, Dubai, UAE</span>
                     </div>
+                  </div>
+                  <div className="mt-4 pt-3 border-top d-flex flex-wrap gap-2">
+                    <Link href="/car-class/all" className="btn btn-outline-dark btn-sm rounded-pill px-3 fw-semibold">All Classes</Link>
+                    <Link href="/services" className="btn btn-outline-dark btn-sm rounded-pill px-3 fw-semibold">Services</Link>
+                    <Link href="/models" className="btn btn-outline-dark btn-sm rounded-pill px-3 fw-semibold">Models</Link>
+                    <Link href="/faqs" className="btn btn-outline-dark btn-sm rounded-pill px-3 fw-semibold">FAQs</Link>
                   </div>
                 </div>
               </div>

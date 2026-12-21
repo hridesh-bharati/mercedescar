@@ -1,29 +1,21 @@
-// src/app/case/page.jsx
-'use client';
-
-import { useState, useEffect } from 'react';
 import Link from 'next/link';
-import Image from 'next/image';
-import { ArrowRight, Calendar, User, Briefcase } from 'lucide-react';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 import { dbService } from '@/services/dbService';
+import CasesClient from './CasesClient';
 
-export default function CasesPage() {
-  const [cases, setCases] = useState([]);
-  const [loading, setLoading] = useState(true);
-
-  useEffect(() => {
-    fetchCases();
-  }, []);
-
-  const fetchCases = async () => {
+async function getCases() {
+  try {
     const res = await dbService.getAll('cases');
-    if (res.success && res.data) {
-      setCases(res.data);
-    }
-    setLoading(false);
-  };
+    return res.success && res.data ? res.data : [];
+  } catch (err) {
+    console.error('Error fetching cases:', err);
+    return [];
+  }
+}
+
+export default async function CasesPage() {
+  const cases = await getCases();
 
   return (
     <>
@@ -45,7 +37,7 @@ export default function CasesPage() {
                     }}
                   ></span>
                   <span className="small fw-bold tracking-wider text-danger">
-                    MERCEDES PORTFOLIO & CASE STUDIES
+                    MERCEDES PORTFOLIO &amp; CASE STUDIES
                   </span>
                 </div>
                 <h1 className="display-5 fw-bold mb-2">
@@ -84,126 +76,67 @@ export default function CasesPage() {
 
         {/* ============ CASES GRID ============ */}
         <div className="container pb-5">
-          {loading ? (
-            <div
-              className="text-center py-5 text-secondary fw-bold"
-              role="status"
-              aria-live="polite"
-            >
-              Loading Mercedes Case Studies...
-            </div>
-          ) : cases.length === 0 ? (
-            <div className="text-center py-5 text-muted card border-0 shadow-sm rounded-4 p-5 bg-white">
-              <Briefcase
-                size={40}
-                className="text-secondary mx-auto mb-3 opacity-50"
-                aria-hidden="true"
-              />
-              <h2 className="fs-5 fw-bold text-dark mb-2">
-                No Mercedes Case Studies Found
-              </h2>
-              <p className="small mb-3">
-                We are updating our portfolio. Please check back soon!
-              </p>
-              <div className="mt-2">
-                <Link
-                  href="/"
-                  className="btn btn-danger btn-sm rounded-pill px-4 fw-bold"
-                >
-                  Back to Home
-                </Link>
+          <CasesClient initialCases={cases} />
+        </div>
+
+        {/* ============ DUBAI CASE STUDIES OVERVIEW & AEO ============ */}
+        <section className="py-5 bg-white border-top">
+          <div className="container">
+            <div className="row g-4 align-items-start">
+              <div className="col-lg-7 text-start">
+                <h2 className="fw-bold text-dark fs-4 mb-3">
+                  Documented Mercedes-Benz Repairs &amp; Facelift Builds in Dubai
+                </h2>
+                <p className="text-secondary small mb-3" style={{ lineHeight: '1.75' }}>
+                  Every repair and conversion case study completed at Mercedes Garage Dubai (German Auto Expert) in Al Quoz Industrial Area 2 follows a strict 4-step inspection workflow: full XENTRY DAS fault scanning with online SCN coding, an upfront itemized estimate in AED, factory-torque OEM installation, and a quality-control road test across Dubai roads.
+                </p>
+                <p className="text-secondary small mb-4" style={{ lineHeight: '1.75' }}>
+                  From M157/M177 V8 Biturbo cooling overhauls and 9G-Tronic mechatronic repairs to AIRMATIC suspension rebuilds and W205-to-W206 or G63 AMG widebody conversions, all documented work carries a 12-month parts and labor warranty for owners in Dubai, Sharjah, and Abu Dhabi. Each portfolio entry details the customer symptom—such as warm cabin AC airflow in peak summer, check-engine misfire warnings, jerky downshifts, or sagging overnight suspension—alongside the exact diagnostic root cause, genuine Bosch, Lemförder, Bilstein, or Mercedes-Benz factory components installed, and transparent AED pricing approved prior to repairs. Flatbed vehicle pickup and recovery are also coordinated from Downtown Dubai, Dubai Marina, Palm Jumeirah, DIFC, and Dubai Hills Estate directly into our Al Quoz bays.
+                </p>
+                <div className="d-flex flex-wrap gap-2">
+                  <Link href="/services" className="btn btn-danger btn-sm rounded-pill px-3 fw-bold">
+                    Repair Services
+                  </Link>
+                  <Link href="/work-process" className="btn btn-outline-dark btn-sm rounded-pill px-3 fw-bold">
+                    4-Step Work Process
+                  </Link>
+                  <Link href="/body-kits/mercedes-facelift" className="btn btn-outline-dark btn-sm rounded-pill px-3 fw-bold">
+                    Facelift Conversions
+                  </Link>
+                  <Link href="/gallery" className="btn btn-outline-dark btn-sm rounded-pill px-3 fw-bold">
+                    Workshop Gallery
+                  </Link>
+                  <Link href="/contact-us" className="btn btn-outline-danger btn-sm rounded-pill px-3 fw-bold">
+                    Request an Estimate
+                  </Link>
+                </div>
+              </div>
+
+              <div className="col-lg-5 text-start">
+                <div className="p-4 rounded-4 bg-light border">
+                  <h2 className="fw-bold text-dark fs-5 mb-3">
+                    Workshop Case FAQ
+                  </h2>
+                  <h3 className="fw-bold text-dark fs-6 mb-1">
+                    What repair types are handled most often in Al Quoz?
+                  </h3>
+                  <p className="text-secondary small mb-3">
+                    High-ambient AC compressor rebuilds, coolant pipe replacements, AIRMATIC strut swaps, 7G/9G-Tronic transmission servicing, and AMG body kit paint-booth installations.
+                  </p>
+                  <h3 className="fw-bold text-dark fs-6 mb-1">
+                    Do repairs include pre- and post-scan XENTRY reports?
+                  </h3>
+                  <p className="text-secondary small mb-0">
+                    Yes. Owners receive digital diagnostic summaries before repair approval and clear confirmation of resolved fault codes at delivery.
+                  </p>
+                </div>
               </div>
             </div>
-          ) : (
-            <div className="row g-4 text-start">
-              {cases.map((item, index) => {
-                const imgUrl =
-                  item.imageUrl || item.image || '/images/servicesman.avif';
-                const snippet = item.description
-                  ? item.description.slice(0, 95) + '...'
-                  : '';
-
-                return (
-                  <div
-                    className="col-lg-4 col-md-6"
-                    key={item.id}
-                    data-anim="up"
-                    data-anim-delay={Math.min(index * 100, 500)}
-                  >
-                    <div className="card border-0 glass-card h-100 shadow-sm overflow-hidden d-flex flex-column rounded-4 bg-white">
-                      <div
-                        className="position-relative overflow-hidden"
-                        style={{ height: '230px' }}
-                      >
-                        <Link
-                          href={`/case/${item.id}`}
-                          aria-label={`View case study: ${item.title}`}
-                        >
-                          <Image
-                            src={imgUrl}
-                            alt={`${item.title || 'Mercedes case study'} — Mercedes-Benz repair in Dubai`}
-                            fill
-                            sizes="(max-width: 768px) 100vw, (max-width: 992px) 50vw, 33vw"
-                            className="object-fit-cover"
-                            style={{ transition: 'transform 0.4s ease' }}
-                            priority={index < 3}
-                          />
-                        </Link>
-                        <span className="position-absolute top-0 end-0 m-3 badge bg-danger text-white px-3 py-2 rounded-pill shadow-sm">
-                          AED {item.price || '0'}
-                        </span>
-                      </div>
-
-                      <div className="p-4 d-flex flex-column flex-grow-1 justify-content-between bg-white bg-opacity-75">
-                        <div>
-                          <div className="d-flex align-items-center justify-content-between mb-2">
-                            <span className="badge bg-danger bg-opacity-10 text-danger px-3 py-1 rounded-pill small fw-semibold">
-                              {item.category || 'Repair'}
-                            </span>
-                            <span className="text-muted small d-flex align-items-center gap-1">
-                              <Calendar size={13} aria-hidden="true" />{' '}
-                              {item.startDate || 'Recent'}
-                            </span>
-                          </div>
-
-                          <h2 className="fs-6 fw-bold mb-2">
-                            <Link
-                              href={`/case/${item.id}`}
-                              className="text-dark text-decoration-none hover-danger"
-                            >
-                              {item.title}
-                            </Link>
-                          </h2>
-
-                          <p className="text-muted small mb-3">{snippet}</p>
-                        </div>
-
-                        <div className="border-top pt-3 border-light-subtle d-flex align-items-center justify-content-between mt-auto">
-                          <span className="text-secondary small d-flex align-items-center gap-1">
-                            <User size={13} aria-hidden="true" />{' '}
-                            {item.client || 'Client'}
-                          </span>
-                          <Link
-                            href={`/case/${item.id}`}
-                            className="btn btn-sm btn-outline-danger rounded-pill px-3 fw-bold d-flex align-items-center gap-1 shadow-sm"
-                            aria-label={`View case study: ${item.title}`}
-                          >
-                            View Case{' '}
-                            <ArrowRight size={14} aria-hidden="true" />
-                          </Link>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                );
-              })}
-            </div>
-          )}
-        </div>
+          </div>
+        </section>
       </main>
 
       <Footer />
     </>
   );
 }
-

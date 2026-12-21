@@ -282,6 +282,40 @@ export default function Testimonials() {
                 </div>
               </div>
             </div>
+
+            {/* Dubai Owner Experience & Service Links */}
+            <div className="row mt-5">
+              <div className="col-12">
+                <div className="p-4 p-md-5 rounded-4 bg-white shadow-sm border text-start">
+                  <h2 className="fw-bold text-dark fs-4 mb-3">
+                    Trusted by Luxury Car Owners Across Dubai &amp; the UAE
+                  </h2>
+                  <p className="text-secondary small mb-3" style={{ lineHeight: '1.75' }}>
+                    Since 2010, drivers from Downtown Dubai, Dubai Marina, Palm Jumeirah, DIFC, Jumeirah, Business Bay, Dubai Hills Estate, and Arabian Ranches have relied on Mercedes Garage Dubai (German Auto Expert) at Warehouse #S2, Al Quoz 20C Street for transparent diagnostics and dealer-standard workmanship.
+                  </p>
+                  <p className="text-secondary small mb-4" style={{ lineHeight: '1.75' }}>
+                    Every mechanical overhaul, AC compressor rebuild, AIRMATIC strut installation, and AMG body kit conversion is completed using factory XENTRY DAS systems and genuine OEM parts backed by a 12-month warranty.
+                  </p>
+                  <div className="d-flex flex-wrap gap-2">
+                    <Link href="/services" className="btn btn-danger btn-sm rounded-pill px-3 fw-bold">
+                      Explore Our Services
+                    </Link>
+                    <Link href="/car-class/all" className="btn btn-outline-dark btn-sm rounded-pill px-3 fw-bold">
+                      All Car Classes
+                    </Link>
+                    <Link href="/work-process" className="btn btn-outline-dark btn-sm rounded-pill px-3 fw-bold">
+                      Our 4-Step Process
+                    </Link>
+                    <Link href="/case" className="btn btn-outline-dark btn-sm rounded-pill px-3 fw-bold">
+                      Repair Case Studies
+                    </Link>
+                    <Link href="/contact-us" className="btn btn-outline-danger btn-sm rounded-pill px-3 fw-bold">
+                      Book Your Visit
+                    </Link>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
         </section>
       </main>

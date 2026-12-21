@@ -111,7 +111,7 @@ export default function ServiceGrid() {
         {filteredServices.length === 0 ? (
           <div className="text-center py-5 bg-white rounded-3 shadow-sm p-4 border">
             <Car size={40} className="text-secondary opacity-50 mb-2 mx-auto" />
-            <h6 className="fw-bold mb-1">No Services Found</h6>
+            <h3 className="h6 fw-bold mb-1">No Services Found</h3>
             <p className="small text-muted mb-3">Try a different search or filter.</p>
             <button
               className="btn btn-dark btn-sm rounded-pill px-4 fw-bold shadow-none"
@@ -139,7 +139,14 @@ export default function ServiceGrid() {
                   >
                     {mainImage ? (
                       <div className="position-relative bg-light" style={{ height: '140px' }}>
-                        <img src={mainImage} alt={title} className="w-100 h-100 object-fit-cover" loading="lazy" />
+                        <img
+                          src={mainImage}
+                          alt={title ? `${title} — Mercedes Garage Dubai` : 'Mercedes-Benz Service in Dubai'}
+                          width={400}
+                          height={140}
+                          className="w-100 h-100 object-fit-cover"
+                          loading="lazy"
+                        />
                         {pics.length > 1 && (
                           <span className="position-absolute top-0 end-0 m-1 bg-dark bg-opacity-75 text-white px-2 py-1 rounded-pill" style={{ fontSize: '9px' }}>
                             📷 {pics.length}
@@ -183,7 +190,7 @@ export default function ServiceGrid() {
           <div className="modal-dialog modal-dialog-centered modal-dialog-scrollable modal-lg">
             <div className="modal-content border-0 rounded-4 overflow-hidden bg-white">
               <div className="modal-header bg-dark text-white px-3 py-2">
-                <h5 className="modal-title fw-bold m-0 small">Select Model</h5>
+                <p className="modal-title fw-bold m-0 small">Select Model</p>
                 <button type="button" className="btn-close btn-close-white shadow-none" data-bs-dismiss="modal" />
               </div>
               <div className="modal-body p-3 bg-light">
