@@ -481,6 +481,29 @@ export default function BlogDetailClient({ blog, blogId }) {
 
               <div className="col-lg-4 text-start" data-anim="left">
                 <BlogSidebar blogs={allBlogs} />
+
+                <div className="card border-0 shadow-sm rounded-4 p-4 mt-4 bg-white">
+                  <h2 className="h5 fw-bold text-dark mb-2">
+                    Mercedes Garage Dubai Workshop Note
+                  </h2>
+                  <p className="text-secondary small mb-3" style={{ lineHeight: '1.7' }}>
+                    Technical articles are reviewed by certified technicians at Mercedes Garage Dubai (Warehouse #S2, Al Quoz 20C Street, Industrial Area 2, Dubai, UAE). Using official XENTRY DAS diagnostics and genuine OEM parts, we back every repair with a 12-month warranty and itemized AED estimates across Dubai, Sharjah, and Abu Dhabi.
+                  </p>
+                  <div className="d-flex flex-wrap gap-2">
+                    <Link href="/services" className="btn btn-danger btn-sm rounded-pill px-3 fw-bold">
+                      Services
+                    </Link>
+                    <Link href="/car-class/all" className="btn btn-outline-dark btn-sm rounded-pill px-3 fw-bold">
+                      Car Classes
+                    </Link>
+                    <Link href="/faqs" className="btn btn-outline-dark btn-sm rounded-pill px-3 fw-bold">
+                      FAQs
+                    </Link>
+                    <Link href="/contact-us" className="btn btn-outline-danger btn-sm rounded-pill px-3 fw-bold">
+                      Book Service
+                    </Link>
+                  </div>
+                </div>
               </div>
             </div>
           </div>

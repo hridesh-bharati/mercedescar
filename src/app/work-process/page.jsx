@@ -181,9 +181,10 @@ export default function WorkProcess() {
                               <Image
                                 src={step.image}
                                 alt={stepAlt}
-                                fill
-                                sizes="(max-width: 992px) 100vw, 50vw"
-                                className="rounded-4 object-fit-cover"
+                                width={600}
+                                height={260}
+                                sizes="(max-width: 991px) 94vw, 600px"
+                                className="rounded-4 w-100 h-100 object-fit-cover"
                                 loading={index < 2 ? 'eager' : 'lazy'}
                               />
                             </div>
@@ -248,9 +249,10 @@ export default function WorkProcess() {
                               <Image
                                 src={step.image}
                                 alt={stepAlt}
-                                fill
-                                sizes="(max-width: 992px) 100vw, 50vw"
-                                className="rounded-4 object-fit-cover"
+                                width={600}
+                                height={260}
+                                sizes="(max-width: 991px) 94vw, 600px"
+                                className="rounded-4 w-100 h-100 object-fit-cover"
                                 loading={index < 2 ? 'eager' : 'lazy'}
                               />
                             </div>
@@ -261,6 +263,62 @@ export default function WorkProcess() {
                   </div>
                 );
               })}
+            </div>
+          </div>
+        </section>
+
+        {/* UAE WORKSHOP STANDARDS & AEO */}
+        <section className="py-5 bg-white border-top">
+          <div className="container">
+            <div className="row g-4 align-items-start">
+              <div className="col-lg-7 text-start">
+                <h2 className="fw-bold text-dark fs-4 mb-3">
+                  Transparent Vehicle Inspection &amp; Quality Standards in Al Quoz, Dubai
+                </h2>
+                <p className="text-secondary small mb-3" style={{ lineHeight: '1.75' }}>
+                  At Mercedes Garage Dubai (German Auto Expert), no mechanical, electrical, or bodywork task begins without your explicit sign-off on an itemized AED estimate. Located at Warehouse #S2, Al Quoz 20C Street, Industrial Area 2, our team connects factory XENTRY DAS diagnostic equipment with online SCN coding to uncover true root causes rather than guessing by trial and error.
+                </p>
+                <p className="text-secondary small mb-4" style={{ lineHeight: '1.75' }}>
+                  Every completed vehicle undergoes digital torque verification, fluid pressure testing tailored for high UAE summer heat, and a structured multi-point quality control drive before handover—backed by our 12-month parts and labor warranty across Dubai, Sharjah, and Abu Dhabi.
+                </p>
+                <div className="d-flex flex-wrap gap-2">
+                  <Link href="/services" className="btn btn-danger btn-sm rounded-pill px-3 fw-bold">
+                    Explore Repair Services
+                  </Link>
+                  <Link href="/car-class/all" className="btn btn-outline-dark btn-sm rounded-pill px-3 fw-bold">
+                    View Car Classes
+                  </Link>
+                  <Link href="/case" className="btn btn-outline-dark btn-sm rounded-pill px-3 fw-bold">
+                    Real Case Studies
+                  </Link>
+                  <Link href="/faqs" className="btn btn-outline-dark btn-sm rounded-pill px-3 fw-bold">
+                    Read Workshop FAQs
+                  </Link>
+                  <Link href="/contact-us" className="btn btn-outline-danger btn-sm rounded-pill px-3 fw-bold">
+                    Schedule Inspection
+                  </Link>
+                </div>
+              </div>
+
+              <div className="col-lg-5 text-start">
+                <div className="p-4 rounded-4 bg-light border">
+                  <h2 className="fw-bold text-dark fs-5 mb-3">
+                    Process Questions from Dubai Owners
+                  </h2>
+                  <h3 className="fw-bold text-dark fs-6 mb-1">
+                    How long does an initial diagnostic scan take?
+                  </h3>
+                  <p className="text-secondary small mb-3">
+                    A complete XENTRY control-module scan and road inspection typically takes 45 to 60 minutes, followed immediately by your written repair breakdown.
+                  </p>
+                  <h3 className="fw-bold text-dark fs-6 mb-1">
+                    Do I receive old parts or photo proof after completion?
+                  </h3>
+                  <p className="text-secondary small mb-0">
+                    Yes. We share WhatsApp progress photos and keep replaced OEM components ready for your inspection upon collection in Al Quoz.
+                  </p>
+                </div>
+              </div>
             </div>
           </div>
         </section>

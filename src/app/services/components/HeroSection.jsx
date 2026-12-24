@@ -31,7 +31,7 @@ export default function HeroSection() {
             className="text-white-50 mx-auto mt-3 mb-0 small"
             style={{ maxWidth: '680px', lineHeight: '1.7' }}
           >
-            Complete Mercedes repair, routine Mercedes service, and dealer-level Mercedes maintenance at our Al Quoz Mercedes workshop and Mercedes garage—performed by a certified Mercedes specialist, experienced Mercedes mechanic, and factory-trained Mercedes technician.
+            Scheduled A/B maintenance, dealer-level XENTRY diagnostics, and mechanical repair at our Al Quoz workshop—handled by certified German car specialists for UAE driving conditions.
           </p>
 
           {/* Search bar */}

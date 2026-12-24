@@ -24,15 +24,26 @@ export async function generateMetadata({ params }) {
     return { title: 'Service Not Found' };
   }
 
-  const title = service.title
+  const rawTitle = service.title
     ? `${service.title} | Mercedes Service Dubai`
     : `Mercedes Service Dubai | ${SITE_NAME}`;
+  const title =
+    rawTitle.length <= 60
+      ? rawTitle
+      : service.title.length <= 42
+        ? `${service.title} | Mercedes Dubai`
+        : `${service.title.slice(0, 50).replace(/\s+\S*$/, '')} | Dubai`;
 
   // ✅ Safely trim to 155 chars — no mid-word cuts
   const rawDesc = service.desc || service.description;
-  const description = rawDesc
-    ? rawDesc.trim().replace(/\s+/g, ' ').slice(0, 152).replace(/\s+\S*$/, '') + '…'
-    : `Professional Mercedes-Benz ${service.title || 'repair'} in Al Quoz, Dubai. Certified technicians and genuine parts at ${SITE_NAME}.`;
+  const cleanRawDesc = rawDesc ? rawDesc.trim().replace(/\s+/g, ' ') : '';
+  const fallbackDesc = `Professional Mercedes-Benz ${service.title || 'repair'} in Al Quoz, Dubai. Certified technicians and genuine OEM parts at ${SITE_NAME}.`;
+  const description =
+    cleanRawDesc.length >= 70
+      ? cleanRawDesc.length <= 155
+        ? cleanRawDesc
+        : cleanRawDesc.slice(0, 152).replace(/\s+\S*$/, '') + '…'
+      : fallbackDesc.slice(0, 155);
 
   const rawOgImage =
     service.imageUrls?.[0] ||

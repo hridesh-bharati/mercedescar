@@ -14,7 +14,7 @@ const SITE_NAME = 'Mercedes Garage Dubai';
 export const metadata = {
   title: { absolute: 'Mercedes Repair FAQs Dubai | Mercedes Garage Dubai' },
   description:
-    'Find answers to common questions about Mercedes engine repair, brake service, transmission issues and maintenance in Al Quoz, Dubai. Expert advice from Mercedes Garage Dubai.',
+    'Answers to common Mercedes-Benz repair, brake, transmission, AC, and maintenance questions in Al Quoz, Dubai from MercedesGarageDubai.',
   alternates: { canonical: `${SITE_URL}/faqs` },
   openGraph: {
     title: 'Mercedes Repair FAQs Dubai | Mercedes Garage Dubai',
@@ -232,7 +232,7 @@ export default function Faqs() {
                   Frequently Asked Questions About Mercedes Repair
                 </h2>
                 <p className="text-secondary small mx-auto mt-2 mb-0" style={{ maxWidth: '680px' }}>
-                  Answers from our Al Quoz Mercedes garage and Mercedes workshop covering scheduled Mercedes service, Mercedes maintenance, and diagnostics by a certified Mercedes specialist, Mercedes mechanic, and Mercedes technician.
+                  Verified answers from Mercedes Garage Dubai (German Auto Expert) in Al Quoz Industrial Area 2 covering scheduled Service A and Service B intervals, XENTRY diagnostics, UAE summer cooling, and repair pricing.
                 </p>
               </div>
             </div>
@@ -254,6 +254,24 @@ export default function Faqs() {
                     <span className="fs-6 tracking-wider">
                       STILL NEED HELP? CHAT TO OUR MERCEDES EXPERTS.
                     </span>
+                  </Link>
+                </div>
+
+                <div className="d-flex flex-wrap justify-content-center gap-2 mt-4">
+                  <Link href="/services" className="btn btn-outline-dark btn-sm rounded-pill px-3 fw-bold">
+                    All Repair Services
+                  </Link>
+                  <Link href="/car-class/all" className="btn btn-outline-dark btn-sm rounded-pill px-3 fw-bold">
+                    Car Classes
+                  </Link>
+                  <Link href="/models" className="btn btn-outline-dark btn-sm rounded-pill px-3 fw-bold">
+                    Models Directory
+                  </Link>
+                  <Link href="/work-process" className="btn btn-outline-dark btn-sm rounded-pill px-3 fw-bold">
+                    Work Process
+                  </Link>
+                  <Link href="/about-us" className="btn btn-outline-dark btn-sm rounded-pill px-3 fw-bold">
+                    About Workshop
                   </Link>
                 </div>
               </div>

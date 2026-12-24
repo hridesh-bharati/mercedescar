@@ -3,9 +3,10 @@ import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 
 export const metadata = {
-  title: 'Terms of Service | Mercedes Garage Dubai',
-  description: 'Terms of service for Mercedes Garage Dubai — service terms, warranty and repair policies.',
+  title: 'Terms of Service',
+  description: 'Terms of service for Mercedes Garage Dubai — vehicle repair policies, estimates, and 12-month warranty in Al Quoz, Dubai, UAE.',
   alternates: { canonical: 'https://www.mercedesgaragedubai.com/terms-of-service' },
+  robots: { index: false, follow: true },
 };
 
 export default function TermsOfService() {

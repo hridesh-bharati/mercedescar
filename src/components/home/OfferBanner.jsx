@@ -103,6 +103,8 @@ export default function OfferBanner({ onBookClick, href = "/contact-us" }) {
             <img
               src="/images/wheel.svg"
               alt="Wheel emblem"
+              width={90}
+              height={90}
               className="offer-emblem"
             />
           </div>

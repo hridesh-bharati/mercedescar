@@ -41,15 +41,24 @@ export async function generateMetadata({ params }) {
     return { title: 'Case Study Not Found' };
   }
 
-  const title = caseData.title
-    ? `${caseData.title} | Mercedes Case Study Dubai`
+  const rawTitle = caseData.title
+    ? `${caseData.title} | Mercedes Case Dubai`
     : `Mercedes Case Study Dubai | ${SITE_NAME}`;
+  const title =
+    rawTitle.length <= 60
+      ? rawTitle
+      : caseData.title.length <= 42
+        ? `${caseData.title} | Mercedes Dubai`
+        : `${caseData.title.slice(0, 50).replace(/\s+\S*$/, '')} | Dubai`;
 
-  const rawDesc = caseData.description || '';
-  const description = rawDesc
-    ? rawDesc.trim().replace(/\s+/g, ' ').slice(0, 152).replace(/\s+\S*$/, '') +
-      '…'
-    : `Mercedes-Benz ${caseData.category || 'repair'} case study from our Al Quoz, Dubai workshop.`;
+  const rawDesc = (caseData.description || '').trim().replace(/\s+/g, ' ');
+  const fallbackDesc = `Mercedes-Benz ${caseData.category || 'repair'} case study from Mercedes Garage Dubai in Al Quoz Industrial Area 2.`;
+  const description =
+    rawDesc.length >= 70
+      ? rawDesc.length <= 155
+        ? rawDesc
+        : rawDesc.slice(0, 152).replace(/\s+\S*$/, '') + '…'
+      : fallbackDesc.slice(0, 155);
 
   const image =
     caseData.imageUrl ||
@@ -57,7 +66,7 @@ export async function generateMetadata({ params }) {
     `${SITE_URL}/images/servicesman.avif`;
 
   return {
-    title,
+    title: { absolute: title },
     description,
     alternates: { canonical: `${SITE_URL}/case/${resolvedParams.id}` },
     openGraph: {

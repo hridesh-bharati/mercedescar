@@ -253,6 +253,38 @@ export default function ServiceDetailClient({ initialService }) {
           </section>
         )}
 
+        <section className="py-5 bg-light border-top">
+          <div className="container">
+            <div className="row g-4 align-items-start">
+              <div className="col-lg-7 text-start">
+                <h2 className="h4 fw-bold text-dark mb-3">
+                  Dubai Climate Standards &amp; 12-Month Warranty Coverage
+                </h2>
+                <p className="text-secondary small mb-3" style={{ lineHeight: '1.75' }}>
+                  Vehicles driven in Dubai face 45°C+ summer temperatures, highway cruising on Sheikh Zayed Road, and coastal humidity that accelerate wear on gaskets, cooling hoses, AC compressors, and air suspension components. At Mercedes Garage Dubai (German Auto Expert) in Al Quoz Industrial Area 2, every {service.title || 'repair'} is carried out using factory XENTRY DAS diagnostics, online SCN coding, and genuine OEM parts backed by a 12-month parts and labor warranty.
+                </p>
+                <div className="d-flex flex-wrap gap-2">
+                  <Link href="/services" className="btn btn-outline-dark btn-sm rounded-pill px-3 fw-bold">All Services</Link>
+                  <Link href="/models" className="btn btn-outline-dark btn-sm rounded-pill px-3 fw-bold">Models Supported</Link>
+                  <Link href="/work-process" className="btn btn-outline-dark btn-sm rounded-pill px-3 fw-bold">Work Process</Link>
+                  <Link href="/faqs" className="btn btn-outline-dark btn-sm rounded-pill px-3 fw-bold">Workshop FAQs</Link>
+                </div>
+              </div>
+              <div className="col-lg-5 text-start">
+                <div className="p-4 bg-white rounded-4 shadow-sm border">
+                  <h2 className="h5 fw-bold text-dark mb-2">Al Quoz Service Details</h2>
+                  <p className="text-secondary small mb-2">
+                    <strong>Location:</strong> Warehouse #S2, Al Quoz 20C Street, Industrial Area 2, Dubai, UAE
+                  </p>
+                  <p className="text-secondary small mb-0">
+                    <strong>Hours:</strong> Monday – Saturday, 9:00 AM – 8:00 PM (Flatbed recovery available across Dubai, Sharjah &amp; Abu Dhabi)
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
         <section className="py-5 bg-white border-top">
           <div className="container text-center">
             <h2 className="fw-bold mb-3">

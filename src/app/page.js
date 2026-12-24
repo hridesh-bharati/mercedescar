@@ -14,7 +14,7 @@ import Preloader from '@/components/layout/PreLoader';
 import OfferBanner from '../components/home/OfferBanner';
 
 export const metadata = {
-  title: 'Mercedes Garage Dubai | Specialist Workshop',
+  title: { absolute: 'Mercedes Garage Dubai | Specialist Workshop UAE' },
 
   description:
     'Looking for a Mercedes garage in Dubai? We are a specialist Mercedes workshop in Al Quoz offering repair, maintenance, and service. Book today.',

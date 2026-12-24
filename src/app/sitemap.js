@@ -48,11 +48,7 @@ const staticRoutes = [
   ['/body-kits/mercedes-facelift', 0.9, 'weekly'],
   ['/body-kits/custom-upgrades', 0.9, 'weekly'],
 
-  // Legal Pages
-  ['/privacy-policy', 0.3, 'yearly'],
-  ['/terms-of-service', 0.3, 'yearly'],
-  ['/cookie-policy', 0.3, 'yearly'],
-  ['/llms.txt', 0.5, 'monthly'],
+  // Legal Pages excluded (noindex utility pages)
 ];
 
 function getValidId(item) {

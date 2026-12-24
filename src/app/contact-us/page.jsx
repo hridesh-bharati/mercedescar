@@ -500,6 +500,63 @@ export default function ContactUs() {
                 </div>
               </div>
             </div>
+
+            {/* Dubai Coverage, Recovery & Booking FAQ */}
+            <div className="row mt-5">
+              <div className="col-12">
+                <div className="card border-0 glass-card p-4 p-md-5 shadow-sm text-start">
+                  <div className="row g-4">
+                    <div className="col-lg-7">
+                      <h2 className="fw-bold text-dark fs-4 mb-3">
+                        Dubai Service Coverage, Flatbed Recovery &amp; Workshop Directions
+                      </h2>
+                      <p className="text-secondary small mb-3" style={{ lineHeight: '1.75' }}>
+                        Our facility at Warehouse #S2, Al Quoz 20C Street, Industrial Area 2 sits minutes from Sheikh Zayed Road (E11) and Al Khail Road (E44). We arrange door-to-door pickup and flatbed recovery across Al Quoz, Downtown Dubai, Business Bay, DIFC, Dubai Marina, Palm Jumeirah, Jumeirah, Al Barsha, Dubai Hills Estate, Arabian Ranches, JLT, Sharjah, and Abu Dhabi.
+                      </p>
+                      <p className="text-secondary small mb-3" style={{ lineHeight: '1.75' }}>
+                        Mercedes Garage Dubai (German Auto Expert) uses official XENTRY DAS diagnostics with online SCN coding and genuine OEM components—backed by our 12-month parts and labor warranty and transparent AED quotes approved prior to work.
+                      </p>
+                      <div className="d-flex flex-wrap gap-2">
+                        <Link href="/services" className="btn btn-danger btn-sm rounded-pill px-3 fw-bold">
+                          View All Services
+                        </Link>
+                        <Link href="/car-class/all" className="btn btn-outline-dark btn-sm rounded-pill px-3 fw-bold">
+                          Car Classes
+                        </Link>
+                        <Link href="/body-kits/amg-body-kits" className="btn btn-outline-dark btn-sm rounded-pill px-3 fw-bold">
+                          AMG Body Kits
+                        </Link>
+                        <Link href="/work-process" className="btn btn-outline-dark btn-sm rounded-pill px-3 fw-bold">
+                          Work Process
+                        </Link>
+                        <Link href="/faqs" className="btn btn-outline-dark btn-sm rounded-pill px-3 fw-bold">
+                          FAQs
+                        </Link>
+                      </div>
+                    </div>
+                    <div className="col-lg-5">
+                      <div className="p-4 rounded-4 bg-white border h-100">
+                        <h2 className="fw-bold text-dark fs-5 mb-3">
+                          Booking Questions in Dubai
+                        </h2>
+                        <h3 className="fw-bold text-dark fs-6 mb-1">
+                          Do I need an advance booking for diagnostics or Service A?
+                        </h3>
+                        <p className="text-secondary small mb-3">
+                          Same-day slots are often available Monday to Saturday (9:00 AM – 8:00 PM). Call +971 56 788 8808 or WhatsApp us ahead to reserve a lift.
+                        </p>
+                        <h3 className="fw-bold text-dark fs-6 mb-1">
+                          What payment methods are accepted in Al Quoz?
+                        </h3>
+                        <p className="text-secondary small mb-0">
+                          We accept AED, cash, Visa, MasterCard, Amex, Apple Pay, and UAE bank transfers once your repair inspection is complete.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
         </section>
       </main>

@@ -3,9 +3,10 @@ import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 
 export const metadata = {
-  title: 'Privacy Policy | Mercedes Garage Dubai',
-  description: 'Privacy policy for Mercedes Garage Dubai — how we collect, use and protect your information.',
+  title: 'Privacy Policy',
+  description: 'Privacy policy for Mercedes Garage Dubai — how we collect, use and protect your information at our Al Quoz, UAE workshop.',
   alternates: { canonical: 'https://www.mercedesgaragedubai.com/privacy-policy' },
+  robots: { index: false, follow: true },
 };
 
 export default function PrivacyPolicy() {
