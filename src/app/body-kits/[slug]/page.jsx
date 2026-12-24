@@ -160,31 +160,36 @@ const getStaticPageContent = (slug, title = '') => {
   };
 };
 
+
 async function getItem(slug) {
   let found = null;
+
   try {
     const res = await dbService.getAll('body_kits_upgrades');
 
     if (res.success && res.data) {
       const dataList = Array.isArray(res.data)
         ? res.data
-        : Object.keys(res.data).map((k) => ({ id: k, ...res.data[k] }));
+        : Object.keys(res.data).map((k) => ({
+            id: k,
+            ...res.data[k],
+          }));
 
-        found = dataList.find(
-          (i) =>
-            i.slug === slug ||
-            i.id === slug ||
-            slugify(i.title) === slug ||
-            (slug === 'amg-body-kits' && i.category?.toLowerCase().includes('amg')) ||
-            (slug === 'mercedes-facelift' &&
-              i.category?.toLowerCase().includes('facelift')) ||
-            (slug === 'custom-upgrades' &&
-              i.category?.toLowerCase().includes('custom'))
-        );
-      }
-    } catch (err) {
-      console.error('Body kit fetch error:', err);
+      found = dataList.find(
+        (i) =>
+          i.slug === slug ||
+          i.id === slug ||
+          slugify(i.title) === slug ||
+          (slug === 'amg-body-kits' &&
+            i.category?.toLowerCase().includes('amg')) ||
+          (slug === 'mercedes-facelift' &&
+            i.category?.toLowerCase().includes('facelift')) ||
+          (slug === 'custom-upgrades' &&
+            i.category?.toLowerCase().includes('custom'))
+      );
     }
+  } catch (err) {
+    console.error('Body kit fetch error:', err);
   }
 
   const staticMeta = getStaticPageContent(slug, found?.title);
@@ -205,6 +210,7 @@ async function getItem(slug) {
     ...staticMeta,
   };
 }
+
 
 export async function generateMetadata({ params }) {
   const resolvedParams = await params;
